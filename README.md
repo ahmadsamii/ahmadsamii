@@ -1,4 +1,5 @@
-<img width="1983" height="793" alt="Muhammad Ahmad Ali Raza" src="https://github.com/user-attachments/assets/6fb2934b-26f3-4b8b-8eef-46313a4aac18" />
+<img width="2172" height="724" alt="Ahmad Raza | AI Solution Architect" src="https://github.com/user-attachments/assets/c6fa41ea-07fb-4863-baa4-face1beed30e" />
+
 
 
 # Hey, I'm Ahmad 👋
